@@ -1,0 +1,59 @@
+# Repository tree
+
+```text
+📄 .gitignore
+📄 CONTRIBUTING.md
+📄 MIGRATION.md
+📄 README.md
+📁 archive
+  📁 learning-notes
+    📄 README.md
+📁 cheatsheets
+  📄 kubectl.md
+  📄 linux.md
+📁 docs
+  📁 01-foundations
+    📁 linux
+      📄 README.md
+      📁 commands
+        📄 basic-commands.md
+      📁 processes
+        📄 processes.md
+    📁 networking
+      📄 README.md
+      📁 fundamentals
+        📄 network-fundamentals.md
+        📄 osi-and-tcp-ip.md
+  📁 02-platform
+    📁 kubernetes
+      📄 README.md
+      📁 architecture
+        📄 etcd.md
+        📄 overview.md
+      📁 networking
+        📄 ingress.md
+        📄 services.md
+      📁 packaging
+        📄 helm.md
+      📁 workloads
+        📄 deployments.md
+        📄 pods.md
+  📁 03-observability
+    📄 README.md
+    📁 prometheus
+      📄 README.md
+  📁 07-operations
+    📄 README.md
+    📁 troubleshooting
+      📄 README.md
+  📁 08-reliability
+    📄 README.md
+📁 sources
+  📄 notion-inventory.md
+📁 templates
+  📄 cheatsheet.md
+  📄 concept.md
+  📄 how-to.md
+  📄 runbook.md
+  📄 troubleshooting.md
+```
